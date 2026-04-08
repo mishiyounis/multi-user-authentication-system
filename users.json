@@ -1,0 +1,17 @@
+[
+    {
+        "username": "john",
+        "email": "john@email.com",
+        "password": "fe68a21fc76bba7b3a3d8e454eca8cd258de68fd08dddf035f23ddbdce6fc049"
+    },
+    {
+        "username": "edward",
+        "email": "edward@email.com",
+        "password": "fe68a21fc76bba7b3a3d8e454eca8cd258de68fd08dddf035f23ddbdce6fc049"
+    },
+    {
+        "username": "ali",
+        "email": "ali@email.com",
+        "password": "e24df920078c3dd4e7e8d2442f00e5c9ab2a231bb3918d65cc50906e49ecaef4"
+    }
+]
