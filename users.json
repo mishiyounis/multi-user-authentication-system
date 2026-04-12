@@ -1,0 +1,10 @@
+[
+    {
+        "username": "akbar",
+        "email": "akbar@email.com",
+        "password": "5d839a10afb8931bccf4be22d8ba766e97384269ff92038b448ac36071df6166",
+        "role": "admin",
+        "created_at": 1776015721.4827147,
+        "is_locked": false
+    }
+]
